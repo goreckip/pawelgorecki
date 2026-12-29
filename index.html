@@ -672,6 +672,19 @@
       border-top: 1px solid var(--border);
     }
 
+    .tl-project-title {
+      margin-top: 24px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tl-project-title ~ .tl-project-title {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
     .tl-detail-section {
       margin-top: 20px;
     }
@@ -1713,9 +1726,20 @@
                 </div>
                 <div class="tl-role">Product Manager — AI</div>
                 <div class="tl-summary">
-                  Delivered a PoC of a branded AI agent that enables consultants
-                  to create on-brand prototypes and convert existing documents to
-                  PwC branding guidelines automatically.
+                  Led an AI market sensing agent from a vague ask to a product
+                  the leadership team uses. It reads thousands of articles and
+                  surfaces the few signals that matter most to the firm. Also
+                  delivered a PoC agent that creates on-brand prototypes and documents.
+                </div>
+                <div class="tl-metrics-inline">
+                  <div class="metric">
+                    <span class="metric-value" data-count="100" data-suffix="k">0k</span>
+                    <span class="metric-label">knowledge nodes analyzed</span>
+                  </div>
+                  <div class="metric">
+                    <span class="metric-value">Top 3</span>
+                    <span class="metric-label">signals on the front page</span>
+                  </div>
                 </div>
               </div>
               <div class="tl-toggle">
@@ -1724,6 +1748,34 @@
             </div>
             <div class="tl-card-body">
               <div class="tl-card-body-inner">
+                <h3 class="tl-project-title">AI Market Sensing Agent</h3>
+                <div class="tl-detail-section">
+                  <h3>The Challenge</h3>
+                  <p>Leadership had to track a market that moves faster than anyone can read: hundreds of articles a week on product launches, competitor moves, pricing, and regulation. News feeds were too noisy, and hand-curated newsletters couldn't be traced back to evidence. A simple LLM summarizer was too risky, because leaders needed output they could defend in front of clients.</p>
+                </div>
+                <div class="tl-detail-section">
+                  <h3>What I Did</h3>
+                  <ul>
+                    <li>Turned "we need a market sensing tool" into one testable question: what should leadership read today, and why does it matter?</li>
+                    <li>Made "no hallucinations, only citations" a product constraint, not a quality goal, so every claim links back to its source paragraph</li>
+                    <li>Designed a human-in-the-loop review flow where each decision is reversible and auditable, and each rejection carries a structured reason the agent can learn from</li>
+                    <li>Co-defined with engineering how signals are rated, so the front page shows the three that matter most to the firm</li>
+                    <li>Drove one-click PowerPoint export after discovery showed that leaders cared most about being able to brief their own teams</li>
+                    <li>Aligned stakeholders on scope cuts to ship the brief, review flow, and export before anything peripheral</li>
+                  </ul>
+                </div>
+                <div class="tl-detail-section">
+                  <h3>Results</h3>
+                  <div class="tl-outcomes-grid">
+                    <div class="metric"><span class="metric-value">1,000s</span><span class="metric-label">of articles broken down into 100k knowledge nodes</span></div>
+                    <div class="metric"><span class="metric-value">Dozens</span><span class="metric-label">of rated signals for users to review</span></div>
+                    <div class="metric"><span class="metric-value">Top 3</span><span class="metric-label">signals for the firm on the front page</span></div>
+                    <div class="metric"><span class="metric-value">100%</span><span class="metric-label">of claims traceable to a source</span></div>
+                  </div>
+                  <p style="margin-top: 12px;">The leadership team can follow the market and its trends without reading through thousands of articles.</p>
+                </div>
+
+                <h3 class="tl-project-title">Branded Prototyping Agent (PoC)</h3>
                 <div class="tl-detail-section">
                   <h3>The Challenge</h3>
                   <p>Business teams across PwC were adopting AI tools like Lovable and Claude Code to rapidly create prototypes and mockups. The problem: everything they built was unbranded — inconsistent with PwC's visual identity and corporate guidelines. The output looked like generic AI work, not professional consulting deliverables.</p>
